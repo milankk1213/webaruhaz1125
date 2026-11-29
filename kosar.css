@@ -4,6 +4,7 @@ main {
     grid-template-areas: "n n"
                         "ar as"
                         "f f";
+    gap: 25px;
 }
 
 nav {
@@ -39,6 +40,12 @@ footer {
     border-radius: 30px;
     text-align: center;
     align-items: center;
+    transition: 0.3s ease;
+}
+
+
+.puska:hover {
+    background-color: #D4AF37;
 }
 
 
@@ -54,6 +61,16 @@ footer {
     background-color: white;
     color: black;
     text-align: center;
+    padding: 12px;
+    margin-top: 53px;
+    margin-right: 15px;
+    border-radius: 17px;
+    transition: 0.3s ease;
+    border: 5px solid rgb(130, 130, 130)
+}
+
+.fizetes:hover {
+    background-color: #c9c9c9;
 }
 
 .fizetes p {
@@ -61,12 +78,17 @@ footer {
     padding: 10px;
     color: white;
     border-radius: 15px;
-    justify-content: start;
-    align-self: center; 
     cursor: pointer;
     transition: 0.3s;
+    display: inline-block; 
 }
 
 .fizetes p:hover {
     background-color: #D4AF37;
+}
+
+
+
+footer {
+    margin-top: 177px;
 }
