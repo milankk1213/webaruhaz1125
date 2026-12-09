@@ -1,0 +1,21 @@
+.nevjegy img{
+    border-radius: 180px;
+    width: 150px;
+}
+
+
+.nevjegy{
+    background-color: whitesmoke;
+    color: black;
+    height: 500px;
+    width: 600px;
+    padding: 25px;
+    text-align: center;
+    border: 5px color(130, 130, 130);
+    border-radius: 60px;
+}
+
+article{
+    display: grid;
+    place-items: center;
+}
