@@ -28,7 +28,7 @@ aside {
     align-self: start;
     top: 0px;
     background-color: #D4AF37;
-    padding: 10px 15px 506px 15px;
+    padding: 10px 15px 590px 15px;
     text-align: justify;
 }
 
@@ -73,7 +73,9 @@ footer {
 
 .kartya a {
     display: block;
+    width: 100px;
     margin: auto;
+    margin-bottom: 10px;
     background-color: white;
     color: black;
     text-decoration: none;
