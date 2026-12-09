@@ -9,3 +9,44 @@ article{
     align-items: center;
 }
 
+section h1{
+    text-align: center;
+    align-items: center;
+    font-size: 50px;
+    color: #D4AF37;
+}
+
+section{
+    min-height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+section p{
+    width: 700px;
+    text-align: justify;
+    font-size: large;
+}
+
+section a{
+    background-color: rgb(131, 131, 131);
+    padding: 10px;
+    color: white;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+section a:hover {
+    background-color: #D4AF37;
+    color: white;
+}
+
+.gomb{
+    text-align: center;
+    background-color: #181818;
+        margin-top: 60px;
+
+}
+
