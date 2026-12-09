@@ -1,0 +1,11 @@
+article{
+    background-image: url(shop1.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    display: grid;
+    justify-content:center;
+    align-items: center;
+}
+
