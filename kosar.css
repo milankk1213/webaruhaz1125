@@ -27,6 +27,9 @@ footer {
 }
 
 
+.puskak {
+    margin-right: 20px;
+}
 
 
 .puska {
@@ -51,7 +54,7 @@ footer {
 
 
 .puska img {
-    width: 200px;
+    width: 100%;
     border-radius: 30px;
     
 }
@@ -91,4 +94,32 @@ footer {
 
 footer {
     margin-top: 177px;
+}
+
+
+@media screen and (max-width: 650px){
+    .puska {
+    grid-template-columns: 1fr;
+    grid-template-areas: "n"
+                        "ar"
+                        "as"
+                        "f";
+    width: 450px;
+}
+    
+}
+
+
+
+@media screen and (max-width: 980px){
+    main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "n"
+                        "ar"
+                        "as"
+                        "f";
+    gap: 25px;
+}
+    
 }

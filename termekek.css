@@ -88,4 +88,17 @@ footer {
     background-color: #D4AF37;
 }
 
-
+@media screen and (max-width: 800px){
+    main {
+    grid-template-columns: 1fr;
+    grid-template-areas: "n"
+                        "as"
+                        "ar"
+                        "se"
+                        "f";
+    aside{
+        position: relative;
+        padding: 20px;
+    }
+}
+}
